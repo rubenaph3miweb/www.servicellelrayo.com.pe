@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SERVICELL EL RAYO ⚡</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: url('https://source.unsplash.com/1600x900/?electronics,repair') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+    header {
+      background-color: rgba(0, 0, 0, 0.8);
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 48px;
+      margin: 0;
+      color: #ffdd00;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+    }
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+    .device-btn {
+      background-color: #ffdd00;
+      color: #000;
+      font-weight: bold;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: transform 0.3s;
+    }
+    .device-btn:hover {
+      transform: scale(1.05);
+    }
+    .failures {
+      display: none;
+      background-color: rgba(0,0,0,0.7);
+      margin-top: 10px;
+      padding: 15px;
+      border-radius: 8px;
+      max-width: 300px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+    }
+    .contact {
+      text-align: center;
+      padding: 30px;
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+    .contact a {
+      display: inline-block;
+      margin: 10px;
+      padding: 15px 25px;
+      background-color: #ffdd00;
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.8);
+      font-size: 14px;
+    }
+    #visitor-count {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SERVICELL EL RAYO ⚡</h1>
+  </header>
+
+  <section class="hero">
+    <h2>¡Expertos en tecnología a tu servicio!</h2>
+    <p>Reparamos celulares, tabletas, computadoras, laptops e impresoras con rapidez, calidad y garantía. ¡Tu equipo en manos de profesionales!</p>
+  </section>
+
+  <section class="buttons">
+    <div>
+      <button class="device-btn" onclick="toggleFailures('celular')">📱 Celular</button>
+      <div id="celular" class="failures">
+        <strong>Fallas comunes:</strong>
+        <ul>
+          <li>Pantalla rota</li>
+          <li>Problemas de carga</li>
+          <li>Fallas de software</li>
+          <li>Reemplazo de batería</li>
+          <li>Conectores dañados</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <button class="device-btn" onclick="toggleFailures('tablet')">📲 Tableta</button>
+      <div id="tablet" class="failures">
+        <strong>Fallas comunes:</strong>
+        <ul>
+          <li>Pantalla táctil sin respuesta</li>
+          <li>Lentitud del sistema</li>
+          <li>Problemas de carga</li>
+          <li>Actualización de software</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <button class="device-btn" onclick="toggleFailures('laptop')">💻 Laptop</button>
+      <div id="laptop" class="failures">
+        <strong>Fallas comunes:</strong>
+        <ul>
+          <li>Lentitud extrema</li>
+          <li>Problemas de arranque</li>
+          <li>Formateo y respaldo</li>
+          <li>Instalación de programas</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <button class="device-btn" onclick="toggleFailures('computadora')">🖥️ Computadora</button>
+      <div id="computadora" class="failures">
+        <strong>Fallas comunes:</strong>
+        <ul>
+          <li>Virus y malware</li>
+          <li>Fallas de hardware</li>
+          <li>Configuración de red</li>
+          <li>Actualización de drivers</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <button class="device-btn" onclick="toggleFailures('impresora')">🖨️ Impresora</button>
+      <div id="impresora" class="failures">
+        <strong>Fallas comunes:</strong>
+        <ul>
+          <li>Atascos de papel</li>
+          <li>Problemas de conexión</li>
+          <li>Instalación de drivers</li>
+          <li>Recarga de tinta</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>📞 Contáctanos</h2>
+    <a href="https://wa.link/xcx7x0" target="_blank">Enviar consulta por WhatsApp</a>
+    <a href="mailto:rubenaph3@gmail.com">Escribir al correo</a>
+    <div id="visitor-count">👁️ Visitas: <span id="count">0</span></div>
+  </section>
+
+  <footer>
+    &copy; 2025 SERVICELL EL RAYO ⚡ | Todos los derechos reservados
+  </footer>
+
+  <script>
+    // Contador de visitas
+    let count = localStorage.getItem('visitCount') || 0;
+    count++;
+    localStorage.setItem('visitCount', count);
+    document.getElementById('count').textContent = count;
+
+    // Mostrar/ocultar fallas
+    function toggleFailures(id) {
+      const el = document.getElementById(id);
+      el.style.display = el.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+</html>
